@@ -7,6 +7,35 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.0.0-beta.8] - 2026-11-29
+
+Layout and filter changes. The new interface gets a layout built for tall phones; the classic screen is unchanged apart from the reset-on-open setting.
+
+### Changed
+- Lens row on the bottom edge of the picture (new interface): tap a stop (0.5, 1x, 2x, 5x, 10x, whatever your phone has), long-press for the zoom dial, pinch still works. The lit stop shows the live zoom.
+- The yellow dot now sits right under the selected mode label.
+- New layout for tall phones: the gear stays above the picture, then the chips (about 73% down), the shutter (about 82%) with the thumbnail and flip button beside it, and the modes (about 90%). Phones shorter than about 1.9:1 keep the old arrangement.
+- The viewfinder shows which filter is on: a small pill at the top of the picture (the look name, plus "· Tone" when a tone slider is moved) and the look button turns yellow.
+- Filters now reset every time the app is opened. The setting is renamed "Keep my look between launches" and is switched off once for everyone; you can switch it back on.
+
+### Fixed
+- Ultra HDR photos taken with the flash get only a slight extra pop (about 7%) instead of glaring highlights.
+- The stamp says Ultra HDR only when the saved file really has the HDR layer.
+- The capture record now says whether the flash fired.
+
+### What to check
+- Tap each lens stop, long-press the row, pinch.
+- The dot sits tight under the mode label; scrub the mode bar.
+- One-handed reach to the shutter on the tall phone; chips above the shutter, modes below, gear above the picture.
+- Close and reopen the app: a filter you set is gone. Pick a look: the pill and the yellow look button show its name. Move a tone slider: the pill adds "Tone".
+- A flash shot of a glossy poster in the dark keeps its detail; a daylight Ultra HDR shot looks as in beta.6.
+
+### Known issues
+- The picture starts at the status bar plus 40 dp; the exact height depends on your phone, tell me if it is not about 90 dp. The gap between picture and chips is 17 to 22 dp, and the modes land at about 90%.
+- On a 360 x 800 phone the shutter is about 84% and the modes about 94%.
+- In the rare case the encoder finds no bright highlights and saves a plain JPEG, the stamp can still say Ultra HDR.
+- Beta; verified by tests only, not yet on a phone.
+
 ## [3.0.0-beta.7] - 2026-11-28
 
 Polish for the new interface (turn it on with the "New interface" switch at the top of Settings). The classic screen is unchanged. No photo, HDR or flash changes in this build.
