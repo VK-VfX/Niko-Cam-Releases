@@ -16,7 +16,7 @@ First build of the 3.1 line: a new look engine you can try, switched off by defa
   - Contrast, highlights and shadows curves that keep black black and white white, with no clipping and no milky blacks.
   - Warmth and tint work on real colour temperature, so white stays white.
   - Imported colour lookup (LUT) looks are handled in the right colour space and rounded properly.
-  - Twelve retuned core looks: Original, Portrait, Crisp, Portra 400, Vivid, Mono, Matte, Cyberpunk, Golden Hour, Bright, Deep Shadow and Teal & Orange.
+  - Twelve retuned core looks: Original, Portrait, Crisp, Vivid, Mono, Faded, Sunset, Soft, Cyberpunk, Deep Shadow, Portra 400 and Teal & Orange (names unchanged for now; new names come next).
   - Newly picked looks start at strength 0.8.
   - The live viewfinder runs the same recipe as the saved photo (Android 13 and newer; older phones and imported LUT looks keep the older preview).
 
