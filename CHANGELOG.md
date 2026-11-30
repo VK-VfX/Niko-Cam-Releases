@@ -7,6 +7,34 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.0-beta.1] - 2026-11-30
+
+First build of the 3.1 line: a new look engine you can try, switched off by default. With the switch off nothing is different from beta.8.
+
+### Added
+- **Looks engine (beta)** in Settings > Advanced. Off keeps the classic looks. On uses the new look maths:
+  - Contrast, highlights and shadows curves that keep black black and white white, with no clipping and no milky blacks.
+  - Warmth and tint work on real colour temperature, so white stays white.
+  - Imported colour lookup (LUT) looks are handled in the right colour space and rounded properly.
+  - Twelve retuned core looks: Original, Portrait, Crisp, Portra 400, Vivid, Mono, Matte, Cyberpunk, Golden Hour, Bright, Deep Shadow and Teal & Orange.
+  - Newly picked looks start at strength 0.8.
+  - The live viewfinder runs the same recipe as the saved photo (Android 13 and newer; older phones and imported LUT looks keep the older preview).
+
+### Fixed
+- Switching the engine back to classic returns a look that was at 0.8 to full strength.
+
+### What to check
+- Turn the engine on and pick Original, Crisp and Deep Shadow on a scene with bright cloud and a deep shadow: cloud texture stays, black stays black.
+- Compare the viewfinder with the saved photo; they should match. Try Cyberpunk at night.
+- Move Warmth, Tint, Contrast and Highlights: no colour cast on white, no clipped sky.
+- Try an imported LUT look and a video with a filter, with the engine on and off.
+- Turn the engine off and confirm photos look the same as before.
+
+### Known issues
+- The other 33 looks keep their old recipes; with the engine on they run through the new maths, so heavy looks like Noir look softer.
+- Look names are unchanged for now.
+- Beta; verified by tests only, not yet on a phone.
+
 ## [3.0.0-beta.8] - 2026-11-29
 
 Layout and filter changes. The new interface gets a layout built for tall phones; the classic screen is unchanged apart from the reset-on-open setting.
