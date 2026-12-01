@@ -7,6 +7,31 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.0-beta.2] - 2026-12-01
+
+Our own look names, a look guide you can long-press, a new Dream Veil look and smaller look names that scroll when they are long.
+
+### Added
+- **Own look names.** 16 looks now carry our own names: The Old Reel, The Warm Memory, The Bold Palette, The Electric Bloom, The Honey Hour, The Night Shift, The Quiet Pastel, The Big Screen, The Late Scene, The Rainy Window, The Summer Epic, The Last Light, The Snapshot Days, Matte, Golden Hour and Bright. Saved looks still load under the new names.
+- **Look guide.** Long-press a look tile to see its name, a one-line vibe and what it is best for.
+- **Dream Veil.** A new look with a soft glowing diffusion around highlights. It shows only while the Looks engine (beta) switch is on. Photos and the live viewfinder glow; video gets only the soft tone.
+
+### Changed
+- Look names are smaller. A name too long for its space scrolls sideways in the picker, the top pill and the yellow look button. With animations off it stays still and ends in "...".
+
+### What to check
+- Long-press a few look tiles: name, vibe line and "Best for" appear.
+- Long names scroll, short names stay still; with animations off they stay still with "...".
+- Saved looks (old Polaroid, Faded, Sunset, Soft) still load under their new names.
+- Engine on: Dream Veil on a portrait and a night scene with lamps. Soft glow around highlights, black stays black, viewfinder matches the saved photo.
+- Engine off: Dream Veil is hidden and everything is as before.
+
+### Known issues
+- Dream Veil in video is tone only (no glow).
+- The viewfinder glow approximates the photo glow.
+- Look names are 10.5 sp, smaller than the app's usual 12 sp minimum, as requested.
+- Beta; verified by tests only, not yet on a phone.
+
 ## [3.1.0-beta.1] - 2026-11-30
 
 First build of the 3.1 line: a new look engine you can try, switched off by default. With the switch off nothing is different from beta.8.
