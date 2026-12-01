@@ -6,10 +6,11 @@ This file is an attribution list, not legal advice.
 
 ## Made by us
 
+- Copyright 2026 Nikezverapps.
 - App code, look recipes and names, Deep Night, Burst HDR and Dream Veil.
 - App icon and logo: generated with an AI tool (Gemini) and chosen by the owner.
 - The developer photo on the About card: source not confirmed yet.
-- The `LICENSE` file is the Apache 2.0 text; its copyright line is not filled in because the owner has not given the name.
+- The `LICENSE` file is the Apache 2.0 text with the copyright line "Copyright 2026 Nikezverapps".
 
 ## Libraries
 
