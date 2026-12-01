@@ -7,6 +7,37 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.0-beta.7] - 2026-12-01
+
+A calmer, livelier look panel, swatches that follow the camera, and a processing indicator that says what your shot is going through.
+
+### Added
+- **Live look swatches.** While the look panel is open the swatches follow the camera (a few times a second) so you see each look on what you are pointing at. They stop when the panel closes, when you press the shutter or record, when the phone is hot, and when animations are off (one still frame). Turn off in Settings > Advanced > Live look swatches.
+- **Smart processing indicator** (new interface). While a photo is finishing, its thumbnail develops from soft grey into colour with a shine, and an eight-blade ring fills round it; when it lands the blades flash green and the thumbnail gives one small pulse. Open the photo while it is still finishing and a slim pill under the top bar, with the Niko's Cam mark, says what is happening (Finishing your photo, Stacking night frames, Merging exposures, Developing RAW, Applying a look, Sharpening your zoom), then "Ready". Turn off in Settings > Advanced > Smart processing indicator to get the thin yellow ring and no pill.
+- The copyright line (Copyright 2026 Nikezverapps) in the LICENSE file and on the Credits page.
+
+### Changed
+- **Look panel header:** the look name is now larger and easier to read (sentence case, scrolls on one line), with a two-line vibe text under it, and the name and vibe cross-fade when you change look.
+- **Look panel motion:** the panel slides and fades in and out, arrows fade, the selected swatch grows smoothly and its tick scales in, and Adjust and the swatches cross-fade. With animations off everything snaps. The shutter is never delayed.
+
+### What to check
+- Open the Look chip: the swatches follow the camera gently with no stutter in the viewfinder. Close it and they stop.
+- Press the shutter with the panel open: the shot is taken at once and the panel closes.
+- Start a video with the panel open, and once with a warm phone: the swatches freeze, the viewfinder stays smooth.
+- Take a night shot and a bright-scene shot: the thumbnail develops with the eight-blade ring, then flashes green once. Open the photo while it is still finishing: the pill says what is happening, then "Ready".
+- Take two quick shots in a row: nothing sticks and the ring ends up idle.
+- Turn on "Remove animations" in system settings: the panel and pill snap, and the swatches stay still.
+- Turn off Live look swatches, then Smart processing indicator: you get one still frame and the thin yellow ring with no pill. Switch to the classic interface and confirm it looks as before.
+- At the largest text size the look name and the pill text do not clip.
+
+### Known issues
+- The processing words and the ring are time-based estimates, not real progress, so a stage word can appear a little early or late.
+- With several quick shots only the newest one shows its status; the older photo's pill ends when the queue is empty.
+- A photo that failed to process still shows "Ready", because the camera's own picture is kept.
+- RAW + JPEG merges show only generic words.
+- The tray and mode bar briefly overlap the look panel while it closes (about 0.2 s).
+- Not yet judged on a phone: animation timing and the pill's position against the editor hint.
+
 ## [3.1.0-beta.6] - 2026-12-01
 
 Credits and licences: everything borrowed is listed in the app, with its licence.
