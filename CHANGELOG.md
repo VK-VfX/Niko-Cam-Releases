@@ -7,6 +7,31 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.0-beta.4] - 2026-12-01
+
+A simpler brightness control and a friendlier look picker, both with On/Off switches in Settings > Advanced.
+
+### Added
+- **Simple brightness control.** Tap the picture and a panel appears beside the focus ring with big Brighter and Darker buttons, a sun you can drag, words like "Brighter +1", and a Back to normal button. It stays until you press the shutter, change mode or leave it for 10 seconds.
+- **Look strip** (new interface, tall phones). Look swatches sit on the picture; big arrows and a swipe on the strip change the look and show its name for a moment. "All looks" opens a panel with the look's name, a one-line vibe, Strength - and +, a Back to original button, and tabs for Colour, Slide, Cinema and B&W.
+
+### What to check
+- Tap the picture: the brightness panel opens beside the focus ring. Try it low on the screen and near the look strip.
+- Take a photo with the panel open: it closes and the shot matches the preview.
+- Swipe the strip and tap the arrows: the name shows for about 2 seconds, and it wraps from the last look to the first.
+- "All looks" opens above the shutter, the shutter still works, and a tap on the picture closes it.
+- Strength - and +, and Back to original, change the preview as expected.
+- Start a video: the strip and arrows disappear and the look stays.
+- Switch both options off in Settings > Advanced: the old slider and look tray come back.
+- Set the text size to the largest: nothing is cut off.
+
+### Known issues
+- Imported LUT looks can't be picked while Look strip is on. Turn it off in Settings > Advanced to use them.
+- Look swatches use one snapshot of the scene, not a live view.
+- The plain look is shown as Original, and the old Studio Original is now Studio Original.
+- Near the left or right edge of the screen the brightness panel can sit under the look arrows.
+- Beta; verified by tests only, not yet on a phone.
+
 ## [3.1.0-beta.3] - 2026-12-01
 
 Quick fixes for two problems found on 3.1.0-beta.2.
