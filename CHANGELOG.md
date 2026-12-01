@@ -7,6 +7,29 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.0-beta.9] - 2026-12-02
+
+Bright patches of light (a lamp on a wall, a window, a lit ceiling) now stay smooth and detailed instead of turning into a flat grey disc.
+
+### Added
+- **Highlight guard** (Settings > Advanced > Highlight guard, on by default). When a bracketed photo is blended, the normal exposure now stays in charge wherever it is usable. The darker frame takes over only where the normal one is close to clipping, and the brighter frame stops adding glare to bright patches. The blend uses smooth transitions, so the blocky edge around bright patches should be gone. Turn it off to get the previous look and compare.
+- The problem report records whether the guard was on and how much the dark frame led.
+
+### What to check
+- Lamp on a wall (the shot that showed a flat grey disc): the bright pool should be smooth with plaster texture, no flat darker disc and no blocky edge. Compare with the stock camera.
+- Bright sky with clouds: cloud detail is still there, the sky is not glaring or blown out compared with the viewfinder.
+- Dim indoor room: as bright as the viewfinder, shadows lifted and clean, no new grain.
+- A face, indoors and in daylight: skin tone and colour match the viewfinder, no blotches.
+- Dark edges next to bright areas: no halos or fringes, and no flicker between two shots of the same scene.
+- Time from shutter to saved feels about the same as beta.8. Settings > Advanced > Highlight guard off brings back the old look.
+
+### Known issues
+- Highlight guard is on by default and changes how every bracketed photo is blended; turn it off in Settings > Advanced to compare.
+- Strongly coloured highlights (neon, a red sunset) where one colour clips while the picture is not yet near white may look slightly more clipped than before. This matches the stock camera.
+- The guard has not been judged on a phone yet; the lamp-wall result is from tests and the new log.
+- The problem report can say "guard on" for a shot where no blending ran.
+- Photo processing still takes about 6 to 8 seconds per bracketed shot.
+
 ## [3.1.0-beta.8] - 2026-12-01
 
 A processing indicator you can actually see, Deep Night covered, and a much easier problem report.
