@@ -7,6 +7,22 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.0-beta.3] - 2026-12-01
+
+Quick fixes for two problems found on 3.1.0-beta.2.
+
+### Fixed
+- The gallery thumbnail now shows your latest photo as soon as the app opens, not only after you take a new one.
+- The viewfinder no longer goes dark (looking like a negative) when you come back from viewing a photo with a filter on.
+
+### What to check
+- Open the app: the thumbnail shows your latest photo.
+- Pick a look with a vignette (Cyberpunk, Deep Shadow, The Old Reel), shoot, open the photo, then come back: the viewfinder looks normal with the filter still on.
+- Repeat with the Looks engine (beta) on and off.
+
+### Known issues
+- Verified by tests only, not yet on a phone.
+
 ## [3.1.0-beta.2] - 2026-12-01
 
 Our own look names, a look guide you can long-press, a new Dream Veil look and smaller look names that scroll when they are long.
