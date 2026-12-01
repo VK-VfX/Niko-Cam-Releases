@@ -7,6 +7,36 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.0-beta.5] - 2026-12-01
+
+A cleaner look panel and a thinner brightness control, both with On/Off switches in Settings > Advanced.
+
+### Added
+- **Look panel** (new interface, tall phones). The picture stays clean: nothing sits on it until you tap the Look chip. The chip opens a curved panel under the picture with the look's name and a one-line vibe, Colour / Slide / Cinema / B&W tabs and round swatches. Arrows appear on the picture's edges only while the panel is open. Swipe the Look chip left or right to change look; a small name toast shows. Taking a photo closes the panel, and the shutter row moves down while it is open.
+- **Adjust** inside the panel: Strength with big - and + buttons, Contrast, and the other look sliders by scrolling, plus a Back to original button.
+
+### Changed
+- **Brightness control is thinner.** A hairline track with tick marks and a yellow centre tick, a ring knob with a value tag, ring + and - buttons, and a round undo button (Back to normal) that dims when brightness is already normal.
+- The beta.4 look strip and its always-on arrows are gone.
+
+### What to check
+- Tap the Look chip: the panel rises and the shutter row moves down. Take a photo: one photo, the panel closes, and the photo has the look you saw.
+- With the panel open, try Back, a tap on the picture, Close and a mode swipe: each closes it and the shutter row returns.
+- Swipe the Look chip left and right: it steps through looks and shows a toast without scrolling the chip row. A plain tap still opens the panel.
+- Tap the arrows on the picture. Tap to focus and pinch to zoom still work elsewhere on the picture.
+- Adjust: change Strength and Contrast, press Back to original, and confirm brightness is unchanged.
+- Tap the picture for brightness: the + / - rings, the knob and the undo ring all agree, and undo is dimmed at 0. Try 1:1 and 16:9 so nothing is cut off.
+- Start a video, or open Quick settings, with the panel open: it closes.
+- Short screen or the largest text size: the old look dock appears instead.
+
+### Known issues
+- Swatches are one snapshot of the scene, not live.
+- Imported LUT looks can't be picked while Look strip is on. Turn it off in Settings > Advanced to use them.
+- Opening settings with the panel open can leave it open behind settings; Back closes the panel first.
+- A look exposure set in the classic Tone dock isn't reset by Back to original.
+- On a 1:1 or very short picture the brightness column can run close to the lens row.
+- Beta; verified by tests only, not yet on a phone.
+
 ## [3.1.0-beta.4] - 2026-12-01
 
 A simpler brightness control and a friendlier look picker, both with On/Off switches in Settings > Advanced.
