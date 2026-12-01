@@ -1,7 +1,7 @@
 # Niko's Cam releases
 
 Niko's Cam is a Pro camera app for Android built with Camera2 and Jetpack Compose, with a
-Leica-inspired dark UI, RAW/DNG capture, HDR+ and Night burst merging, Looks and custom LUTs.
+dark pro-style UI, RAW/DNG capture, Burst HDR and Deep Night merging, Looks and custom LUTs.
 
 This repository is the only place Niko's Cam is released. The private source repository
 never publishes anything.

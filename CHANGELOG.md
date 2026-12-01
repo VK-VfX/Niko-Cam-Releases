@@ -93,7 +93,7 @@ Our own look names, a look guide you can long-press, a new Dream Veil look and s
 ### What to check
 - Long-press a few look tiles: name, vibe line and "Best for" appear.
 - Long names scroll, short names stay still; with animations off they stay still with "...".
-- Saved looks (old Polaroid, Faded, Sunset, Soft) still load under their new names.
+- Saved looks (the ones renamed above) still load under their new names.
 - Engine on: Dream Veil on a portrait and a night scene with lamps. Soft glow around highlights, black stays black, viewfinder matches the saved photo.
 - Engine off: Dream Veil is hidden and everything is as before.
 
@@ -112,7 +112,7 @@ First build of the 3.1 line: a new look engine you can try, switched off by defa
   - Contrast, highlights and shadows curves that keep black black and white white, with no clipping and no milky blacks.
   - Warmth and tint work on real colour temperature, so white stays white.
   - Imported colour lookup (LUT) looks are handled in the right colour space and rounded properly.
-  - Twelve retuned core looks: Original, Portrait, Crisp, Vivid, Mono, Faded, Sunset, Soft, Cyberpunk, Deep Shadow, Portra 400 and Teal & Orange (names unchanged for now; new names come next).
+  - Twelve retuned core looks: Original, Portrait, Crisp, Vivid, Mono, Faded, Sunset, Soft, Cyberpunk, Deep Shadow, the warm film-style look and Teal & Orange (names unchanged for now; new names come next).
   - Newly picked looks start at strength 0.8.
   - The live viewfinder runs the same recipe as the saved photo (Android 13 and newer; older phones and imported LUT looks keep the older preview).
 
@@ -332,7 +332,7 @@ First build of the 3.0 line. The camera, quick sheet and stamp upgrades are in; 
 
 ### Changed
 - Sharper, cleaner photos: sharpening now works on brightness only and runs before film grain, so it no longer amplifies grain or colour noise or fringes coloured edges.
-- Night, HDR+ and Realistic keep their colours: street lamps, skin and sky no longer shift hue when the shadows are lifted.
+- Night, Burst HDR and Realistic keep their colours: street lamps, skin and sky no longer shift hue when the shadows are lifted.
 - Exposure fusion blends in linear light, with fewer halos around bright edges.
 - Saturation, vibrance and the shadow/highlight weighting now use a P3 brightness weighting, so looks shift slightly compared with 2.17.
 - The viewfinder match no longer clips colour channels separately when it brightens.
@@ -370,7 +370,7 @@ First build of the 3.0 line. The camera, quick sheet and stamp upgrades are in; 
 ## [2.17.18] - 2026-11-22
 
 ### Added
-- Adaptive Night Sight.
+- Adaptive Deep Night.
 - ML Kit scene detection.
 - Arc sliders.
 
