@@ -7,6 +7,33 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.0-beta.8] - 2026-12-01
+
+A processing indicator you can actually see, Deep Night covered, and a much easier problem report.
+
+### Added
+- **Problem report that survives a paste.** "Report a problem" and "Share the log" now give a short summary first: one settings line, then the last 6 shots with each frame's exposure and ISO, brightness and clipped highlights in the viewfinder versus the result, the tone and merge path, and timings. The long raw log is still there under "Share the full log".
+- Deep Night shots now show the processing indicator and the pill ("Stacking night frames" and so on).
+
+### Changed
+- **Processing indicator timing.** The ring and the developing thumbnail now follow how long photos really take (under a second) instead of a slow fixed timer, so you see the blades fill. When a photo is ready they fill to full, flash green, and the thumbnail gives one small pulse. The indicator stays visible for at least 0.7 s, and never delays the shutter or your next shot. If you open a photo just after it finishes, the pill shows "Ready" once.
+
+### What to check
+- Take a normal photo, then a Deep Night photo, with Smart processing indicator on: the thumbnail develops, the blades fill, and "Ready" shows once, not twice.
+- Take a Deep Night shot, then another right after: the busy notification goes away when both are done.
+- Turn Smart processing indicator off and take a Deep Night shot: no pill and nothing changes from before.
+- Settings > Report a problem (or Share the log): the share sheet offers a file and text, and the text opens with one settings line and a short block per recent shot. "Share the full log" still gives the long file.
+- Photos look the same as beta.7 in brightness and the shutter feels no slower. In the report, compare "view hi" with "result hi" and the ms timings.
+- Optional, to help us: shoot a bright lamp on a wall with HDR on and off, wait a few seconds, then share the log.
+
+### Known issues
+- Some report fields (clipped share, timings, skipped samples) fill in a moment after the photo is saved, so share the log a few seconds after the shot.
+- A Deep Night shot that fails to save may flash "Ready" for a moment.
+- Older app versions cannot read the new log lines.
+- The indicator's fill speed is learned per session and starts from defaults after each restart.
+- Burst HDR can turn a bright lamp pool on a wall into a flat grey disc with a mosaic edge. Still being investigated; the new report records what we need to fix it.
+- Not yet judged on a phone: animation timing.
+
 ## [3.1.0-beta.7] - 2026-12-01
 
 A calmer, livelier look panel, swatches that follow the camera, and a processing indicator that says what your shot is going through.
