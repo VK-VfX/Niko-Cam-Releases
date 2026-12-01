@@ -6,6 +6,8 @@ dark pro-style UI, RAW/DNG capture, Burst HDR and Deep Night merging, Looks and 
 This repository is the only place Niko's Cam is released. The private source repository
 never publishes anything.
 
+Credits and licences: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (also inside the app: Settings > About > Credits and licences).
+
 ## Releases
 
 - All releases: https://github.com/VK-VfX/Niko-Cam-Releases/releases

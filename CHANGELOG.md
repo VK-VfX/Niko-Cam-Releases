@@ -7,6 +7,25 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.0-beta.6] - 2026-12-01
+
+Credits and licences: everything borrowed is listed in the app, with its licence.
+
+### Added
+- **Credits and licences** page (Settings > About > Credits and licences). It lists what is ours, the libraries the app uses, both fonts, the GeoNames place data and the ML Kit models, each with its licence, and shows the full licence texts inside the app.
+- `THIRD_PARTY_NOTICES.md` in this repository: the same attribution list in plain text. It is an attribution list, not legal advice.
+
+### What to check
+- Settings > About > Credits and licences opens, Back returns to About, and Back again closes settings. Try it in the classic and the new interface.
+- Tap each licence title: the text shows and scrolls inside its box without fighting the page scroll.
+- At the largest text size nothing is cut off and every row is still tappable.
+- Read the "Made by us" lines: the icon and logo line and "developer photo source not confirmed yet" should match what you meant.
+
+### Known issues
+- The developer photo's source is marked "not confirmed" until the owner confirms it.
+- Screen readers read the expand arrow on licence rows aloud and the row doesn't announce expanded or collapsed yet.
+- Verified by tests only, not yet on a phone.
+
 ## [3.1.0-beta.5] - 2026-12-01
 
 A cleaner look panel and a thinner brightness control, both with On/Off switches in Settings > Advanced.
