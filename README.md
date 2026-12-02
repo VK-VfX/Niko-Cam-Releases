@@ -37,3 +37,11 @@ Releases are signed with the Nikezvera release key. Certificate SHA-256 fingerpr
 
 Each release run prints the signer certificate in its "Verify the signing key" step and
 refuses to publish if it does not match this key, or if the APK is signed with the debug key.
+
+## Beta, stable and reports
+
+- Versions like `3.1.0-beta.N` were betas. 3.1.0 is the first stable 3.1; later stable versions use the same channel.
+- The source is the private repository `VK-VfX/Niko-Cam-Plus` (no public URL). Its `docs/RUNBOOK.md` and `docs/ARCHITECTURE.md` explain builds, releases and the photo pipeline.
+- The branch `never-spiral-apk-builds` is written by the release workflow only (the APK and `version.json`). Do not edit, rename or delete it by hand: installed apps read it to update.
+- `CHANGELOG.md` is the source of the release notes: a release uses its `## [x.y.z]` section as the GitHub Release body, plus any note typed when the release is started.
+- To report a problem, use "Share report" in the app and send it with the version shown in the app; it summarises the last shots and settings (no location or file names).
