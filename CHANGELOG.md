@@ -7,31 +7,40 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
-## [3.1.0-beta.11] - 2026-12-02
+## [3.1.0] - 2026-12-02
 
-A real gallery for your Niko's Cam photos, and Pro panels that close when you tap away.
+The first stable 3.1: a new interface, a real gallery, calmer Pro tools, faster and truer photos.
 
 ### Added
-- **Gallery.** Open it from the grid icon in the photo viewer. Every Niko's Cam photo in Pictures/Niko's Cam appears in a 3-column grid with date headers, newest first, a fast date scroll and a tap on a date header to jump. Long-press (or the Select button) to select, then Share or Delete. Delete asks first, then gives you 6 seconds to Undo. A photo that is still finishing shows its ring and can't be edited, shared or deleted until it is done.
-- **Photo access, asked only when you open the gallery** (never at startup). Without it Android only lets the app see photos it saved itself, which is why only one picture used to show. "Not now" is remembered and a calm screen offers the system picker. If you choose "Selected photos only" on Android 14 or later, a line explains and a button opens Settings.
-- The photo viewer now shows "n / m", swipes through every photo, swipes down to go back, and has an info card with exposure, ISO, aperture, size and date read from the photo. Edit is a filled yellow pill, Share a plain icon, Delete a red icon.
-- **Pro panels close on a tap.** In Pro mode, tapping the picture or empty space closes the open panel (it only closes, focus does not move). Tapping the active tool again, Back, or changing mode closes it too; the shutter still takes the photo with a panel open. Pro now opens with the panel collapsed until you tap a tool.
+- **The new interface ("Rangefinder"), on by default.** The picture, one line of live numbers (zoom, shutter, aperture, ISO, exposure) that are also the controls, the shutter, the thumbnail and the mode words. Tap a number for an instrument rail with a value bubble, detent clicks and - / + ends. Swipe the picture down for the control drawer (settings, ratio, RAW, flash, HDR, timer, grid, histogram, tone, shooting tools), swipe up for the looks panel. In Pro the rail stays open and the big card is gone. The lens row (0.5 / 1x / 2 / 5) shows in Photo, Deep Night, Pro and Video. Settings is a calmer spec sheet with Photo intelligence inside Advanced. One look everywhere: the design system, type and motion are shared by the camera, Settings, the gallery and the viewer. Turn it off in Settings > Advanced > Rangefinder interface to get the previous interface back. If it ever fails to start twice in a row it turns itself off and tells you once.
+- **Gallery.** Open it from the grid icon in the photo viewer: every Niko's Cam photo in Pictures/Niko's Cam in a 3-column grid with date headers, a fast date scroll, select, share, and delete with a 6-second Undo. A photo that is still finishing shows its ring and cannot be edited, shared or deleted yet.
+- **Photo access, asked only when you open the gallery** (never at startup). Without it Android only shows photos the app saved itself, which is why only one picture used to show. "Not now" is remembered; a calm screen offers the system picker. With "Selected photos only" on Android 14 or later a line explains and a button opens Settings.
+- The photo viewer shows "n / m", swipes through every photo, swipes down to go back, and has an info card with exposure, ISO, aperture, size and date. Edit is a filled yellow pill.
+- **Pro panels close on a tap.** In Pro, tapping the picture or empty space closes the open panel (it only closes, focus does not move); the shutter still takes the photo with a panel open.
+- **Smart processing indicator**, live look swatches and a much shorter, clearer problem report with `final-view` (carried from the 3.1 betas).
+
+### Changed
+- **Faster photo finishing**, looks that keep the exposure you saw, calmer colour under a look, and a highlight guard so bright patches of light stay smooth (carried from betas 7 to 10).
 
 ### What to check
-- Open the gallery from the viewer: the explainer shows once, then Android's photo question. Older Niko's Cam photos appear after you allow.
-- Long-press to select; Select all, Share and Delete work; Undo within 6 seconds brings a photo back; after the bar expires it stays gone.
-- Take a photo and open the grid while it finishes: the ring shows and Edit, Share and Delete wait.
-- Android 14 or later: choose "Selected photos only" and check the footer and the Open Settings button.
-- In Pro mode tap ISO, pick a value, then tap the picture: the panel closes and focus does not move. Tap the shutter with a panel open: it closes and takes the photo. Pinch zoom still works.
-- Everything still works with animations turned off.
+- First launch: the new screen opens, the picture shows, and the shutter, flip and thumbnail work. Force-close it and reopen: still the new interface.
+- Tap the picture to focus, then drag the brightness sun up and down: the drawer and the looks panel must not open. Pinch to zoom, double-tap to flip, swipe sideways to change mode, swipe down for the drawer, swipe up for looks, tap outside a panel (it should only close).
+- Take photos back to back, with the volume key, with a 3-second timer, in Deep Night, and in Pro with manual shutter and ISO: each saves and the thumbnail updates.
+- Record a video; try time-lapse and panorama.
+- Use the drawer for flash (Off, Auto, On, Torch), timer, grid, RAW, ratio, HDR, tone, histogram and shooting tools.
+- Open Settings, scroll every row, flip Advanced > Rangefinder interface off and on, open About and Stamp.
+- Open the gallery (permission question the first time), select, delete and Undo; a photo still finishing shows its ring.
+- Large text and TalkBack: labels are read, the controls are at least 48dp, and the rail and drawer scroll on short screens.
+- Photos, brightness and HDR look like beta.10.
 
 ### Known issues
-- With "Selected photos only", the grid shows just the photos you allowed.
-- Photos can't show badges (Burst HDR, Deep Night...) yet, because a photo can't be matched to its log record reliably; Before/After is not built.
-- On Android 11 or later, tapping Undo before the system's trash question is answered (for photos this app did not write) leaves the photo in the system trash.
-- On Android 10 or earlier, closing the app within 6 seconds of a delete cancels the delete and the photo stays.
-- The interface redesign is designed (Rangefinder) and being built behind a switch; it is not in this beta.
-- Not yet judged on a phone: the gallery and the Pro panel behaviour.
+- This is the first time the new interface is used on a phone; the screens are checked by tests, not by hand yet. If anything is wrong, send the problem report.
+- If the new interface crashes after it has been showing for a couple of seconds, it does not turn itself off; clear the app data or tell me.
+- With "Selected photos only", the gallery shows just the photos you allowed.
+- The Settings detail pages (Stamp, Dark-scene guard, Sensor health, About, This phone) keep their older layout inside the new sheet, with larger text.
+- Photos cannot show badges (Burst HDR, Deep Night...) in the gallery yet, and there is no Before/After.
+- Very dark looks (The Late Scene) on dim scenes are lifted by at most 0.75 stop on purpose.
+- The Pro tool panel now closes on a tap outside it, with no Settings switch.
 
 ## [3.1.0-beta.10] - 2026-12-02
 
