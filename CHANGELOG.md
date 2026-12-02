@@ -7,6 +7,28 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.2] - 2026-12-02
+
+A simpler brightness graph: light dots.
+
+### Changed
+- **Light dots replace the boxed histogram.** A row of 24 small dots sits along the bottom edge of the picture. A bigger dot means more of the picture is at that brightness. Too much shadow or highlight is named on the picture ("Shadows 8%", "Highlights 12%"). Tap the dots to change the graph: Luma, then RGB, then Off. The drawer Histogram option still does the same, and brings the dots back after Off.
+- **The look name pill is gone from the picture.** Open the look from the Look word on the line under the picture, from the drawer, or by swiping up.
+- **Pro shows the Luma dots** at the bottom edge too (hidden while the Pro rail is open).
+- The lens row sits 40 dp higher so it never covers the dots.
+
+### What to check
+- Photo: 24 dots along the bottom edge. Point at a bright sky and see "Highlights n%"; cover the lens and see "Shadows n%".
+- Tap the dots: Luma, RGB or Off shows for about a second and a half. The drawer Histogram option changes the same way and brings them back after Off.
+- Pro: Luma dots by default; tap once for RGB, again for Off; the drawer option restores them.
+- The lens row sits clear above the dots; tapping a stop never changes the graph; tap-to-focus works above the dots strip; shutter and flip are unaffected.
+- The look name pill is gone and the look still opens from the three places above. At the largest text size the labels stay readable.
+
+### Known issues
+- The bottom 48 dp strip of the picture belongs to the dots: tap-to-focus does not work there, and a double-tap there cycles the graph twice instead of flipping the camera.
+- After the dots go Off, the way back is the drawer Histogram option.
+- At the largest text size the "Shadows" or "Highlights" word can crowd the centre mode word.
+
 ## [3.1.1] - 2026-12-02
 
 Quick fixes to the new interface, from using it on the phone.
