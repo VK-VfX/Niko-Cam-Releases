@@ -7,6 +7,38 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.0-beta.10] - 2026-12-02
+
+Faster photo finishing, looks that no longer darken your photos, and calmer colour.
+
+### Changed
+- **Photo finishing is faster.** Frames are decoded in parallel and the heavy pixel steps now use all the cores. The picture is the same, it just arrives sooner. It falls back to one thread when the phone is hot or short on memory.
+- **Looks keep the exposure you saw.** After a look is applied, the photo's brightness is held close to what it was before the look (a small budget for moody looks), and shadows can no longer be crushed to pure black as badly. Highlights, colour and the HDR boost are not touched.
+- **Colour no longer stacks.** The viewfinder colour match used to add saturation on top of the look. Under a look it now only calms colour, never adds, so selfies and greens look less over-vivid.
+- The problem report now shows `final-view`, how much brighter or darker the saved photo is than the viewfinder after the look, and the look guard's numbers.
+
+### Added
+- **Highlight safe finish** (Settings > Advanced, off by default). When on, the final brightness match never darkens bright areas and local contrast fades out in highlights, so a bright patch of light stays brighter in the middle than at its edge.
+- The problem report records, per shot, what each processing step did (brightness, clipped share, whether a bright patch's centre is darker than its edge) and a log-only guess of the scene type (lamp, backlit, low light...). They change nothing in your photo.
+
+### What to check
+- Take a normal photo and a night photo; the shot-to-saved time and the stage times in the report should be clearly shorter than in beta.9.
+- Take 6 to 8 shots back to back: the phone should not get hot or stutter and every shot should save.
+- Use The Big Screen, The Last Light and The Late Scene on a normal scene and compare the saved photo with the viewfinder (see `final-view` in the report): it should be close, not much darker.
+- Take a selfie with and without a look: colour should be calmer, skin not orange, nothing dull or grey.
+- Shoot a lamp lighting a wall with Highlight guard on, then with Highlight safe finish off and on: the bright pool should be smooth.
+- Shoot in a dark room: shadows clean, not lifted into grey or noisy.
+- Take one Deep Night shot and check it saves; open an Ultra HDR photo in your gallery and check the highlights are not glaring.
+
+### Known issues
+- Very dark looks (The Late Scene) on dim scenes are lifted by at most 0.75 stop, so some stay moody on purpose.
+- A very dark result that was already dark before the look (for example a lamp against a black background) is not lifted; this needs a decision.
+- Under a look, colour is no longer boosted to match the viewfinder; selfies may look a little calmer.
+- On a phone that is already hot, finishing may stay slower because it falls back to one thread.
+- Highlight safe finish is off by default; whether it should be on is for you to judge.
+- Photo finishing times and the new looks' numbers are from tests; not yet judged on a phone.
+- Gallery grid, wider access to your Niko's Cam photos and the calmer interface are designed but not built yet.
+
 ## [3.1.0-beta.9] - 2026-12-02
 
 Bright patches of light (a lamp on a wall, a window, a lit ceiling) now stay smooth and detailed instead of turning into a flat grey disc.
