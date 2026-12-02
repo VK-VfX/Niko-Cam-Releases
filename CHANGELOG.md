@@ -7,6 +7,29 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.1] - 2026-12-02
+
+Quick fixes to the new interface, from using it on the phone.
+
+### Changed
+- **Photo mode shows what Photo needs.** The line under the picture now shows your Look and HDR (one tap each: Look opens the looks panel, HDR switches On/Off). Shutter speed, ISO, aperture and EV are only in Pro now. In Night it shows the Look and the night length (3 s, 6 s, Deep). Pro and Video are unchanged. To change brightness in Photo, tap the picture and drag the brightness control as before.
+- **Mode words sit together.** Night, Photo and Video are now a compact row around the centre instead of spread across the screen; the other modes scroll in as you swipe. Tap a word or swipe to change mode.
+- **A slimmer lens row.** The 0.5 / 1x / 2 / 5 row is thinner and shrinks to a small "1x" chip after 3 seconds; tap the chip, pinch or change zoom to bring it back. The stops are still easy to hit. The brightness graph (histogram) moved to the top-left, so the lens row no longer covers it.
+- Behind the scenes: CI is faster and cancels superseded runs, and there are new runbook and architecture docs (no change to the app).
+
+### What to check
+- Photo and Night: the line shows Look and HDR (or Night length), tapping them works, the lens row is slim, and the app opens without a crash.
+- Wait 3 seconds: the lens row becomes a chip; tapping the chip, pinching or changing zoom brings it back; tapping a stop still zooms on both cameras.
+- Mode words: Night, Photo and Video sit close together; swipe and tap change the mode; at the largest text size the words do not overlap.
+- Turn on the histogram in the drawer: it sits top-left under the look name and the lens row does not cover it. In Pro it must not cover the white-balance readout.
+- Pro and Video still show all their numbers and rails. TalkBack reads the Look and HDR controls.
+
+### Known issues
+- In Photo, zoom between the lens stops needs a pinch; the number rail is in Pro and Video only.
+- With TalkBack, the lens row can fold into its chip while you explore; double-tap the chip to open it again.
+- In Pro, the histogram may sit close to the top-left readouts.
+- The look name shows twice in Photo (top-left pill and the line); say if you want one removed.
+
 ## [3.1.0] - 2026-12-02
 
 The first stable 3.1: a new interface, a real gallery, calmer Pro tools, faster and truer photos.
