@@ -7,6 +7,32 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.0-beta.11] - 2026-12-02
+
+A real gallery for your Niko's Cam photos, and Pro panels that close when you tap away.
+
+### Added
+- **Gallery.** Open it from the grid icon in the photo viewer. Every Niko's Cam photo in Pictures/Niko's Cam appears in a 3-column grid with date headers, newest first, a fast date scroll and a tap on a date header to jump. Long-press (or the Select button) to select, then Share or Delete. Delete asks first, then gives you 6 seconds to Undo. A photo that is still finishing shows its ring and can't be edited, shared or deleted until it is done.
+- **Photo access, asked only when you open the gallery** (never at startup). Without it Android only lets the app see photos it saved itself, which is why only one picture used to show. "Not now" is remembered and a calm screen offers the system picker. If you choose "Selected photos only" on Android 14 or later, a line explains and a button opens Settings.
+- The photo viewer now shows "n / m", swipes through every photo, swipes down to go back, and has an info card with exposure, ISO, aperture, size and date read from the photo. Edit is a filled yellow pill, Share a plain icon, Delete a red icon.
+- **Pro panels close on a tap.** In Pro mode, tapping the picture or empty space closes the open panel (it only closes, focus does not move). Tapping the active tool again, Back, or changing mode closes it too; the shutter still takes the photo with a panel open. Pro now opens with the panel collapsed until you tap a tool.
+
+### What to check
+- Open the gallery from the viewer: the explainer shows once, then Android's photo question. Older Niko's Cam photos appear after you allow.
+- Long-press to select; Select all, Share and Delete work; Undo within 6 seconds brings a photo back; after the bar expires it stays gone.
+- Take a photo and open the grid while it finishes: the ring shows and Edit, Share and Delete wait.
+- Android 14 or later: choose "Selected photos only" and check the footer and the Open Settings button.
+- In Pro mode tap ISO, pick a value, then tap the picture: the panel closes and focus does not move. Tap the shutter with a panel open: it closes and takes the photo. Pinch zoom still works.
+- Everything still works with animations turned off.
+
+### Known issues
+- With "Selected photos only", the grid shows just the photos you allowed.
+- Photos can't show badges (Burst HDR, Deep Night...) yet, because a photo can't be matched to its log record reliably; Before/After is not built.
+- On Android 11 or later, tapping Undo before the system's trash question is answered (for photos this app did not write) leaves the photo in the system trash.
+- On Android 10 or earlier, closing the app within 6 seconds of a delete cancels the delete and the photo stays.
+- The interface redesign is designed (Rangefinder) and being built behind a switch; it is not in this beta.
+- Not yet judged on a phone: the gallery and the Pro panel behaviour.
+
 ## [3.1.0-beta.10] - 2026-12-02
 
 Faster photo finishing, looks that no longer darken your photos, and calmer colour.
