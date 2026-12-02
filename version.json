@@ -1,0 +1,7 @@
+{
+  "versionCode": 87,
+  "versionName": "3.1.2",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "af2cd2eaa9b50187d027cc089b92405bc66404f0d20bce66ffc08cd38844c8d1",
+  "notes": "3.1.2: the brightness graph is now 24 light dots along the bottom of the picture. Tap them to change Luma, RGB or Off. The look name pill is gone; open looks from the Look word, the drawer or a swipe up."
+}
