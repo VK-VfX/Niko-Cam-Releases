@@ -1,0 +1,37 @@
+name: Check docs
+
+# Cheap checks on this repository's own files. It never builds or publishes anything.
+on:
+  push:
+    branches: [main]
+    paths: ["CHANGELOG.md", "README.md", "scripts/**", "docs/**"]
+  pull_request:
+    paths: ["CHANGELOG.md", "README.md", "scripts/**", "docs/**"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-docs-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Scripts parse
+        run: for f in scripts/*.sh; do bash -n "$f"; done
+      - name: Newest changelog section is complete
+        run: |
+          VER=$(grep -m1 -oP '^## \[\K[0-9][^]]*' CHANGELOG.md)
+          echo "Newest version in CHANGELOG.md: $VER"
+          bash scripts/check-release.sh "$VER"
+      - name: Local links in README resolve
+        run: |
+          fail=0
+          for l in $(grep -oP '\]\(\K[^)#:]+(?=\))' README.md | sort -u); do
+            [ -e "$l" ] || { echo "::error::README links to missing file $l"; fail=1; }
+          done
+          exit $fail

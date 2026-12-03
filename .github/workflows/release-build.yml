@@ -52,7 +52,7 @@ jobs:
           fi
 
       - name: Check out the source (private)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           repository: VK-VfX/Niko-Cam-Plus
           ref: ${{ inputs.ref }}
@@ -69,6 +69,24 @@ jobs:
           bash ci/read-version.sh app/build.gradle.kts | tee "$RUNNER_TEMP/version.txt"
           cat "$RUNNER_TEMP/version.txt" >> "$GITHUB_OUTPUT"
 
+      # Fail in seconds, not after a 10-minute build: the changelog must already have this version's section.
+      # A dry run only warns; a real publish stops here.
+      - name: Check out this repository (changelog and scripts)
+        uses: actions/checkout@v6
+        with:
+          path: rel
+          persist-credentials: false
+
+      - name: Pre-flight, changelog section for this version
+        env:
+          VERSION_NAME: ${{ steps.ver.outputs.versionName }}
+          PUBLISH: ${{ inputs.publish }}
+        run: |
+          if ! bash rel/scripts/check-release.sh "$VERSION_NAME" rel/CHANGELOG.md; then
+            if [ "$PUBLISH" = "true" ]; then exit 1; fi
+            echo "::warning::Pre-flight failed (dry run, continuing)."
+          fi
+
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
@@ -78,6 +96,7 @@ jobs:
           cache-dependency-path: |
             src/**/*.gradle*
             src/**/gradle-wrapper.properties
+            src/gradle/libs.versions.toml
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v4
@@ -185,19 +204,12 @@ jobs:
           fi
 
       - name: Upload the APK as a run artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: niko-cam-release-apk
           path: src/app/build/outputs/apk/release/app-release.apk
           if-no-files-found: error
           retention-days: 3
-
-      # This repository (public) holds CHANGELOG.md, which becomes the GitHub Release body.
-      - name: Check out this repository (changelog)
-        uses: actions/checkout@v4
-        with:
-          path: rel
-          persist-credentials: false
 
       # A dry run never publishes, so a missing changelog section is only a warning here; a real publish fails below.
       - name: Check the changelog has this version (dry run)
