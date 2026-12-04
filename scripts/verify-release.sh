@@ -4,7 +4,7 @@
 set -euo pipefail
 VER="${1:?usage: verify-release.sh <versionName> <versionCode>}"
 CODE="${2:?usage: verify-release.sh <versionName> <versionCode>}"
-REPO="${REPO:-VK-VfX/Niko-Cam-Releases}"
+REPO="${REPO:-nikezxvera/niko-cam-releases}"
 BR=never-spiral-apk-builds
 git fetch -q origin "$BR"
 J=$(git show "origin/$BR:version.json")

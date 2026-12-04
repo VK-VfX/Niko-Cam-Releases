@@ -4,7 +4,7 @@
 # Needs gh (REST only), jq, git. It never publishes unless the dry run is green. Run it from a clone of this repo.
 set -euo pipefail
 REF="${1:?usage: release.sh <plus-ref> <versionName> <versionCode> [--dry-only]}"; VER="${2:?}"; CODE="${3:?}"
-REPO="${REPO:-VK-VfX/Niko-Cam-Releases}"; CERT="${CERT:-5d1eb0a92fdf}"; WF=release-build.yml
+REPO="${REPO:-nikezxvera/niko-cam-releases}"; CERT="${CERT:-5d1eb0a92fdf}"; WF=release-build.yml
 bash "$(dirname "$0")/check-release.sh" "$VER"
 dispatch() { gh api -X POST "repos/$REPO/actions/workflows/$WF/dispatches" -f ref=main -f "inputs[ref]=$REF" -f "inputs[publish]=$1" -f "inputs[expect_cert]=$CERT"; }
 latest() { gh api "repos/$REPO/actions/workflows/$WF/runs?per_page=1" --jq '.workflow_runs[0]|"\(.id) \(.status) \(.conclusion // "-") \(.created_at)"'; }

@@ -1,6 +1,6 @@
 name: Build and release
 
-# Builds the private source (VK-VfX/Niko-Cam-Plus), signs it with the release key stored in THIS repository's
+# Builds the private source (nikezxvera/niko-cam-plus), signs it with the release key stored in THIS repository's
 # secrets, and publishes the APK and version.json to this repository's never-spiral-apk-builds branch, which is
 # where the installed app's updater reads from. Started by hand only: there is no push or pull-request trigger.
 on:
@@ -54,7 +54,7 @@ jobs:
       - name: Check out the source (private)
         uses: actions/checkout@v6
         with:
-          repository: VK-VfX/Niko-Cam-Plus
+          repository: nikezxvera/niko-cam-plus
           ref: ${{ inputs.ref }}
           token: ${{ secrets.SOURCE_TOKEN }}
           path: src
@@ -253,7 +253,9 @@ jobs:
           fi
           mkdir -p /tmp/out && cp src/app/build/outputs/apk/release/app-release.apk /tmp/out/niko-cam-release.apk
           SHA=$(sha256sum /tmp/out/niko-cam-release.apk | cut -d' ' -f1)
-          BASE="https://raw.githubusercontent.com/${REPO}/never-spiral-apk-builds"
+          # Pinned on purpose: installed apps only accept an apkUrl that starts with this legacy path (UpdateManager BASE,
+          # UpdatePolicy). GitHub redirects it to the renamed repository. Do not derive it from ${REPO}.
+          BASE="https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds"
           jq -n --argjson code "$VERSION_CODE" --arg name "$VERSION_NAME" --arg url "$BASE/niko-cam-release.apk" \
             --arg sha "$SHA" --arg notes "$NOTES" \
             '{versionCode:$code, versionName:$name, apkUrl:$url, sha256:$sha, notes:$notes}' > /tmp/out/version.json

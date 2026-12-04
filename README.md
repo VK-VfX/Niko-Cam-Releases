@@ -1,6 +1,6 @@
 # Niko's Cam releases
 
-[![Latest release](https://img.shields.io/github/v/release/VK-VfX/Niko-Cam-Releases?label=latest)](https://github.com/VK-VfX/Niko-Cam-Releases/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/nikezxvera/niko-cam-releases?label=latest)](https://github.com/nikezxvera/niko-cam-releases/releases/latest)
 
 Niko's Cam is a Pro camera app for Android built with Camera2 and Jetpack Compose, with a
 dark pro-style UI, RAW/DNG capture, Burst HDR and Deep Night merging, Looks and custom LUTs.
@@ -10,7 +10,7 @@ never publishes anything.
 
 ## Get the app
 
-1. Open the [latest release](https://github.com/VK-VfX/Niko-Cam-Releases/releases/latest).
+1. Open the [latest release](https://github.com/nikezxvera/niko-cam-releases/releases/latest).
 2. Download the file named `niko-cam-X.Y.Z.apk` (the app). `version.json` is only for the in-app updater: you do not need it.
 3. Open the APK on your phone and allow installs from your browser or file manager when Android asks.
 4. Already installed? The app checks for updates itself and offers them in the app.
@@ -21,7 +21,7 @@ Credits and licences: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (also
 
 ## Links
 
-- All releases: https://github.com/VK-VfX/Niko-Cam-Releases/releases
+- All releases: https://github.com/nikezxvera/niko-cam-releases/releases
 - What changed: [CHANGELOG.md](CHANGELOG.md)
 - How to write release notes: [docs/RELEASE_TEMPLATE.md](docs/RELEASE_TEMPLATE.md)
 
@@ -49,7 +49,7 @@ refuses to publish if it does not match this key, or if the APK is signed with t
 
 ## Reports and the update branch
 
-- The source is the private repository `VK-VfX/Niko-Cam-Plus` (no public URL). Its `docs/RUNBOOK.md` and `docs/ARCHITECTURE.md` explain builds, releases and the photo pipeline.
+- The source is the private repository `nikezxvera/niko-cam-plus` (no public URL). Its `docs/RUNBOOK.md` and `docs/ARCHITECTURE.md` explain builds, releases and the photo pipeline.
 - The branch `never-spiral-apk-builds` is written by the release workflow only (the APK and `version.json`). Do not edit, rename or delete it by hand: installed apps read it to update.
 - `CHANGELOG.md` is the source of the release notes: a release uses its `## [x.y.z]` section as the GitHub Release body, plus any note typed when the release is started.
 - To report a problem, use "Share report" in the app and send it with the version shown in the app; it summarises the last shots and settings (no location or file names).

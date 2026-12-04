@@ -7,6 +7,29 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.3] - 2026-12-04
+
+New stamp layouts and a slimmer brightness control.
+
+### Changed
+- **Six new stamp layouts replace the old ones:** Film rebate, Data back, Contact slug, Hairline caption, Niko line and Monogram seal. They use the real app logo. The stamp ink is picked from the picture under it so it stays readable.
+- **Everyone starts on the Niko line.** Phones that had an older stamp layout saved, or none, now show the Niko line. Pick another in Settings > Stamp. The old Style, Position and Bar colour rows are gone from the stamp settings.
+- **Slimmer brightness control.** A narrow slider with one reset button (the plus and minus buttons are gone). The value tag sits beside the knob, away from the focus ring, and has more room at large font sizes. Settings > Advanced "Simple brightness control" switches back to the old curved slider.
+
+### What to check
+- Turn the stamp on. An upgraded phone should show the Niko line. Cycle all six layouts.
+- Film rebate: the picture is fully visible between the strips, and the gallery Ultra HDR highlights match the plain JPEG.
+- Very dark and very bright scenes: the stamp ink is readable on both. Try a long signature.
+- Tap to focus near the left edge and near the right edge: the slider opens beside the ring, the tag stays on screen, and the knob drags.
+- Largest font size: the value tag is not cut off.
+- Reset button returns to 0. TalkBack reads Brighter, Darker and Back to normal.
+- Take a Night photo and a panorama with the stamp on: the shot is saved either way.
+- Seal ring text follows the circle with sensible letter spacing. Check the arrow symbol in Film rebate and the orientation of the Contact slug crop tick.
+
+### Known issues
+- At the largest font size the layout names "Hairline caption" and "Monogram seal" in Stamp settings may be cut off.
+- Pixel drawing of the new layouts is checked by eye only; the gain map under the Film rebate can shift by up to about 2 px of photo, inside the edge feather.
+
 ## [3.1.2] - 2026-12-02
 
 A simpler brightness graph: light dots.
